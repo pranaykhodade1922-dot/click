@@ -2,6 +2,10 @@
 
 Unreleased
 
+- `Option.get_error_hint` now includes the environment variable name derived
+  from `Context.auto_envvar_prefix` when `show_envvar=True`, matching
+  `Option.get_help_extra`. {issue}`3914`
+
 - The old parser, deprecated in 8.2, is removed. {meth}`Command.parse_args`
   parses arguments directly. {issue}`2205`
 
